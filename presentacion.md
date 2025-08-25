@@ -1,6 +1,6 @@
 # Presentación
-Hola! Mi nombre es [COMPLETAR].
+Hola! Mi nombre es Gino.
 
-En mi tiempo libre me gusta...
+En mi tiempo libre me gusta tocar la guitarra, programar..
 
-Mi instrucción favorita del manual de intel es...
+Mi instrucción favorita del manual de intel es RDTSC, devuelve el contador de ciclos del cpu al instante.
